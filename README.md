@@ -11,9 +11,11 @@ A full-stack analytics dashboard for restaurant order management.
 
 ## Tech Stack
 
-- Frontend: React with Tailwind CSS
-- Backend: PHP
-- Charts: Recharts
+- Frontend: React.js with Tailwind CSS, React Router DOM, Axios
+- Backend: Core PHP
+- Charts & Visualizations: Recharts
+- Database: MySQL (via XAMPP)
+- Includes mock data (restaurants.json, orders.json) for analytics
 
 ## Setup Instructions
 
